@@ -24,11 +24,13 @@ async def main():
     if result["fetch_status"] == "failure":
         raise RuntimeError("All news sources failed; do not replace the previous public index.")
     raw = service.get_run_stage(result["run_id"], "raw", max_items=500)["items"]
-    groups = {"ai-tech": [], "major-news": []}
+    groups = {"ai-tech": []}
     for row in sorted(raw, key=lambda x: x["published_at"], reverse=True):
         category = row.get("metadata", {}).get("category", "")
-        group = "ai-tech" if category in {"ai-news", "ai-tools", "tech"} else "major-news"
-        if len(groups[group]) >= 50:
+        if category not in {"ai-news", "ai-tools", "tech"}:
+            continue
+        group = "ai-tech"
+        if len(groups[group]) >= 30:
             continue
         # Do not export article bodies, local paths, account data, or model state.
         groups[group].append({"title": row["title"], "url": row["url"], "source": row.get("metadata", {}).get("feed_name", ""), "published_at": row["published_at"]})
@@ -38,7 +40,7 @@ async def main():
     output.mkdir(parents=True, exist_ok=True)
     (output / "latest.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     lines = ["# Horizon 新闻候选索引", "", f"抓取时间（UTC）：{now.isoformat()}", "范围：过去24小时。以下仅为候选标题，不是已核实的新闻总结。", ""]
-    for key, title in [("ai-tech", "科技与AI"), ("major-news", "国内外要闻")]:
+    for key, title in [("ai-tech", "科技与AI")]:
         lines += [f"## {title}", ""]
         for row in groups[key]:
             safe_title = re.sub(r"[\r\n\[\]]", " ", row["title"])

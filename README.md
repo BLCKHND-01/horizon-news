@@ -1,8 +1,8 @@
-# 科技与大事新闻雷达
+# 科技与AI简报
 
 Horizon 原生采集 + ChatGPT 云端定时总结。
 
-- 关注科技、AI创作工具，以及国内外重大事件；不设财经栏目。
+- 仅关注科技和AI创作工具；每次精选3至5条，不含综合时事及财经。
 - 使用固定版本 Horizon 的 `HorizonPipelineService.fetch_items` 收集最近24小时的公开新闻。
 - `public/latest.json` 和 `public/latest.md` 仅包含公开标题、来源、时间和原文链接，不保存新闻全文、账户信息或登录令牌。
 - GitHub Actions 负责采集；ChatGPT 现有定时任务负责阅读并核实来源、筛选总结和通知。

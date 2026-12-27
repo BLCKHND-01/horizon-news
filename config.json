@@ -35,20 +35,6 @@
         "enabled": true
       },
       {
-        "name": "BBC World",
-        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-        "category": "world",
-        "profile": "general-news",
-        "enabled": true
-      },
-      {
-        "name": "中国新闻网滚动新闻",
-        "url": "https://www.chinanews.com.cn/rss/scroll-news.xml",
-        "category": "china-world",
-        "profile": "general-news",
-        "enabled": true
-      },
-      {
         "name": "The Verge",
         "url": "https://www.theverge.com/rss/index.xml",
         "category": "tech",
@@ -59,17 +45,13 @@
   },
   "processing": {
     "profiles_dir": "profiles",
-    "default_profile": "general-news",
+    "default_profile": "tech-news",
     "profile_settings": {
       "ai-creator": {
         "threshold": 6.5,
         "topic_dedup": true
       },
       "tech-news": {
-        "threshold": 6.5,
-        "topic_dedup": true
-      },
-      "general-news": {
         "threshold": 6.5,
         "topic_dedup": true
       }
@@ -79,27 +61,19 @@
     "time_window_hours": 24
   },
   "digest": {
-    "max_items": 12,
+    "max_items": 5,
     "group_by": "profile",
     "profile_order": [
       "ai-creator",
-      "tech-news",
-      "general-news"
+      "tech-news"
     ],
     "category_groups": {
       "ai": {
         "name": "AI创作与科技",
-        "limit": 6,
+        "limit": 5,
         "categories": [
           "ai-creator",
           "tech-news"
-        ]
-      },
-      "general": {
-        "name": "国内外要闻",
-        "limit": 6,
-        "categories": [
-          "general-news"
         ]
       }
     },
