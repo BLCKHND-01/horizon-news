@@ -1,0 +1,1 @@
+Cover significant domestic and international public affairs, public health, science, society, and policy. Prefer direct reporting over commentary. Exclude celebrity gossip, sports scores, advertising, and unverified viral claims. Primarily financial or AI product stories belong to finance-news or ai-creator instead.

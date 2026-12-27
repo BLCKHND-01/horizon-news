@@ -1,0 +1,114 @@
+{
+  "ai": {
+    "provider": "openai-chatgpt",
+    "model": "gpt-6-luna",
+    "languages": [
+      "zh"
+    ],
+    "analysis_concurrency": 2,
+    "enrichment_concurrency": 2
+  },
+  "sources": {
+    "hackernews": {
+      "enabled": false
+    },
+    "rss": [
+      {
+        "name": "OpenAI News",
+        "url": "https://openai.com/news/rss.xml",
+        "category": "ai-tools",
+        "profile": "ai-creator",
+        "enabled": true
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/atom/everything/",
+        "category": "ai-tools",
+        "profile": "ai-creator",
+        "enabled": true
+      },
+      {
+        "name": "量子位",
+        "url": "https://wechat2rss.xlab.app/feed/7131b577c61365cb47e81000738c10d872685908.xml",
+        "category": "ai-news",
+        "profile": "ai-creator",
+        "enabled": true
+      },
+      {
+        "name": "BBC World",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "category": "world",
+        "profile": "general-news",
+        "enabled": true
+      },
+      {
+        "name": "中国新闻网滚动新闻",
+        "url": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+        "category": "china-world",
+        "profile": "general-news",
+        "enabled": true
+      },
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/rss/index.xml",
+        "category": "tech",
+        "profile": "tech-news",
+        "enabled": true
+      }
+    ]
+  },
+  "processing": {
+    "profiles_dir": "profiles",
+    "default_profile": "general-news",
+    "profile_settings": {
+      "ai-creator": {
+        "threshold": 6.5,
+        "topic_dedup": true
+      },
+      "tech-news": {
+        "threshold": 6.5,
+        "topic_dedup": true
+      },
+      "general-news": {
+        "threshold": 6.5,
+        "topic_dedup": true
+      }
+    }
+  },
+  "collection": {
+    "time_window_hours": 24
+  },
+  "digest": {
+    "max_items": 12,
+    "group_by": "profile",
+    "profile_order": [
+      "ai-creator",
+      "tech-news",
+      "general-news"
+    ],
+    "category_groups": {
+      "ai": {
+        "name": "AI创作与科技",
+        "limit": 6,
+        "categories": [
+          "ai-creator",
+          "tech-news"
+        ]
+      },
+      "general": {
+        "name": "国内外要闻",
+        "limit": 6,
+        "categories": [
+          "general-news"
+        ]
+      }
+    },
+    "default_group_limit": 2
+  },
+  "display": {
+    "icon_style": "ascii"
+  },
+  "email": null,
+  "webhook": null,
+  "wechat": null
+}
