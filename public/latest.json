@@ -1,95 +1,107 @@
 {
-  "generated_at": "2026-12-29T14:55:20.107788+00:00",
+  "generated_at": "2026-12-30T14:09:50.871088+00:00",
   "lookback_hours": 24,
   "fetch_status": "success",
   "source_counts": {
-    "rss": 14
+    "rss": 16
   },
   "groups": {
     "ai-tech": [
       {
-        "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-        "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+        "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+        "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
         "source": "The Verge",
-        "published_at": "2026-12-29T14:00:00Z"
+        "published_at": "2026-12-30T14:00:00Z"
       },
       {
-        "title": "A new app tries to redefine your relationship with phone calls",
-        "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
         "source": "The Verge",
-        "published_at": "2026-12-29T14:00:00Z"
+        "published_at": "2026-12-30T13:00:00Z"
       },
       {
-        "title": "PlayStation has been training AI on your personal data for months",
-        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-        "source": "The Verge",
-        "published_at": "2026-12-29T13:57:14Z"
+        "title": "Quoting Helen Toner",
+        "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+        "source": "Simon Willison",
+        "published_at": "2026-12-30T12:44:22Z"
       },
       {
-        "title": "Claude’s office suite is a logical step toward workplace slopification",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "title": "The year AI hacked it all",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
         "source": "The Verge",
-        "published_at": "2026-12-29T13:00:00Z"
+        "published_at": "2026-12-30T12:00:00Z"
       },
       {
-        "title": "A guide to Congress’ big plans for Big Tech",
-        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
         "source": "The Verge",
-        "published_at": "2026-12-29T13:00:00Z"
-      },
-      {
-        "title": "The movies we couldn’t stop talking about in 2026",
-        "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-        "source": "The Verge",
-        "published_at": "2026-12-29T12:00:00Z"
-      },
-      {
-        "title": "Anthropic removes Claude feature that silently scanned your devices",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-        "source": "The Verge",
-        "published_at": "2026-12-29T11:11:29Z"
+        "published_at": "2026-12-30T11:00:48Z"
       },
       {
         "title": "量子位编辑作者招聘",
-        "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=4&sn=59886f087f49aac0747b0b75e2495fe5",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=4&sn=3a84cbc497400bf20be5202da9188d81",
         "source": "量子位",
-        "published_at": "2026-12-29T04:31:00Z"
+        "published_at": "2026-12-30T08:33:00Z"
       },
       {
-        "title": "一台MacBook就能训机器人，华人博士生开源世界模型新方案",
-        "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=3&sn=914e1550c71b79163c4130fb1260abdd",
+        "title": "OpenAI金融组Leader：人大附校友",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=3&sn=0b5823d28fa9ee87ab486882d1825d2c",
         "source": "量子位",
-        "published_at": "2026-12-29T04:31:00Z"
+        "published_at": "2026-12-30T08:33:00Z"
       },
       {
-        "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
-        "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=2&sn=7775b45f5209b874d0b720afea8a9a47",
+        "title": "翁家翌365字节代码复现宇树转笔，“训具身模型的都是骗子”",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=2&sn=3991b38b8fc53912c85a291ef0ebcfae",
         "source": "量子位",
-        "published_at": "2026-12-29T04:31:00Z"
+        "published_at": "2026-12-30T08:33:00Z"
       },
       {
-        "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-        "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=1&sn=ce6a6cc814c2c989744e39899d6bcab0",
+        "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=1&sn=ff7b8d7dd3cbdc2882dbbf8fb8609901",
         "source": "量子位",
-        "published_at": "2026-12-29T04:31:00Z"
+        "published_at": "2026-12-30T08:33:00Z"
       },
       {
-        "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-        "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+        "title": "Jarvis",
+        "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+        "source": "Simon Willison",
+        "published_at": "2026-12-30T01:28:11Z"
+      },
+      {
+        "title": "Quoting Amos Wenger",
+        "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+        "source": "Simon Willison",
+        "published_at": "2026-12-30T01:19:23Z"
+      },
+      {
+        "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+        "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
         "source": "The Verge",
-        "published_at": "2026-12-28T17:16:06Z"
+        "published_at": "2026-12-29T23:24:45Z"
       },
       {
-        "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-        "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
         "source": "The Verge",
-        "published_at": "2026-12-28T15:46:39Z"
+        "published_at": "2026-12-29T22:44:41Z"
       },
       {
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "title": "Datasette video advent calendar retrospective",
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+        "source": "Simon Willison",
+        "published_at": "2026-12-29T20:24:35Z"
+      },
+      {
+        "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+        "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
         "source": "The Verge",
-        "published_at": "2026-12-28T15:13:10Z"
+        "published_at": "2026-12-29T16:30:00Z"
+      },
+      {
+        "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+        "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+        "source": "The Verge",
+        "published_at": "2026-12-29T16:04:50Z"
       }
     ]
   }

@@ -1,21 +1,23 @@
 # Horizon 新闻候选索引
 
-抓取时间（UTC）：2026-12-29T14:55:20.107788+00:00
+抓取时间（UTC）：2026-12-30T14:09:50.871088+00:00
 范围：过去24小时。以下仅为候选标题，不是已核实的新闻总结。
 
 ## 科技与AI
 
-- [The Aeon Pro is an elite controller for the gamer who has everything else](https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review) — The Verge · 2026-12-29T14:00:00Z
-- [A new app tries to redefine your relationship with phone calls](https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks) — The Verge · 2026-12-29T14:00:00Z
-- [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) — The Verge · 2026-12-29T13:57:14Z
-- [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop) — The Verge · 2026-12-29T13:00:00Z
-- [A guide to Congress’ big plans for Big Tech](https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers) — The Verge · 2026-12-29T13:00:00Z
-- [The movies we couldn’t stop talking about in 2026](https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important) — The Verge · 2026-12-29T12:00:00Z
-- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) — The Verge · 2026-12-29T11:11:29Z
-- [量子位编辑作者招聘](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=4&sn=59886f087f49aac0747b0b75e2495fe5) — 量子位 · 2026-12-29T04:31:00Z
-- [一台MacBook就能训机器人，华人博士生开源世界模型新方案](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=3&sn=914e1550c71b79163c4130fb1260abdd) — 量子位 · 2026-12-29T04:31:00Z
-- [A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=2&sn=7775b45f5209b874d0b720afea8a9a47) — 量子位 · 2026-12-29T04:31:00Z
-- [视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=1&sn=ce6a6cc814c2c989744e39899d6bcab0) — 量子位 · 2026-12-29T04:31:00Z
-- [The Apple Watch Series 12 is back to its best price ahead of the new year](https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale) — The Verge · 2026-12-28T17:16:06Z
-- [Springer Nature’s websites have been offline for days after a cyberattack](https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack) — The Verge · 2026-12-28T15:46:39Z
-- [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act) — The Verge · 2026-12-28T15:13:10Z
+- [SwitchBot’s new AI Art Frame made me rethink color E Ink](https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on) — The Verge · 2026-12-30T14:00:00Z
+- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) — The Verge · 2026-12-30T13:00:00Z
+- [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — Simon Willison · 2026-12-30T12:44:22Z
+- [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic) — The Verge · 2026-12-30T12:00:00Z
+- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) — The Verge · 2026-12-30T11:00:48Z
+- [量子位编辑作者招聘](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=4&sn=3a84cbc497400bf20be5202da9188d81) — 量子位 · 2026-12-30T08:33:00Z
+- [OpenAI金融组Leader：人大附校友](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=3&sn=0b5823d28fa9ee87ab486882d1825d2c) — 量子位 · 2026-12-30T08:33:00Z
+- [翁家翌365字节代码复现宇树转笔，“训具身模型的都是骗子”](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=2&sn=3991b38b8fc53912c85a291ef0ebcfae) — 量子位 · 2026-12-30T08:33:00Z
+- [国产GPU高光时刻：这片晶圆，纯国产的！](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=1&sn=ff7b8d7dd3cbdc2882dbbf8fb8609901) — 量子位 · 2026-12-30T08:33:00Z
+- [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — Simon Willison · 2026-12-30T01:28:11Z
+- [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — Simon Willison · 2026-12-30T01:19:23Z
+- [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs) — The Verge · 2026-12-29T23:24:45Z
+- [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) — The Verge · 2026-12-29T22:44:41Z
+- [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/) — Simon Willison · 2026-12-29T20:24:35Z
+- [The Beats Powerbeats Pro 2 are $80 off, marking a new low price](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale) — The Verge · 2026-12-29T16:30:00Z
+- [Wooting’s 100HE is its next full-size keyboard, coming in 2027](https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard) — The Verge · 2026-12-29T16:04:50Z
