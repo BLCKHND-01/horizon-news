@@ -1,23 +1,18 @@
 # Horizon 新闻候选索引
 
-抓取时间（UTC）：2026-12-30T14:09:50.871088+00:00
+抓取时间（UTC）：2026-12-31T14:23:09.129100+00:00
 范围：过去24小时。以下仅为候选标题，不是已核实的新闻总结。
 
 ## 科技与AI
 
-- [SwitchBot’s new AI Art Frame made me rethink color E Ink](https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on) — The Verge · 2026-12-30T14:00:00Z
-- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) — The Verge · 2026-12-30T13:00:00Z
-- [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — Simon Willison · 2026-12-30T12:44:22Z
-- [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic) — The Verge · 2026-12-30T12:00:00Z
-- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) — The Verge · 2026-12-30T11:00:48Z
-- [量子位编辑作者招聘](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=4&sn=3a84cbc497400bf20be5202da9188d81) — 量子位 · 2026-12-30T08:33:00Z
-- [OpenAI金融组Leader：人大附校友](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=3&sn=0b5823d28fa9ee87ab486882d1825d2c) — 量子位 · 2026-12-30T08:33:00Z
-- [翁家翌365字节代码复现宇树转笔，“训具身模型的都是骗子”](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=2&sn=3991b38b8fc53912c85a291ef0ebcfae) — 量子位 · 2026-12-30T08:33:00Z
-- [国产GPU高光时刻：这片晶圆，纯国产的！](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=1&sn=ff7b8d7dd3cbdc2882dbbf8fb8609901) — 量子位 · 2026-12-30T08:33:00Z
-- [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — Simon Willison · 2026-12-30T01:28:11Z
-- [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — Simon Willison · 2026-12-30T01:19:23Z
-- [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs) — The Verge · 2026-12-29T23:24:45Z
-- [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) — The Verge · 2026-12-29T22:44:41Z
-- [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/) — Simon Willison · 2026-12-29T20:24:35Z
-- [The Beats Powerbeats Pro 2 are $80 off, marking a new low price](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale) — The Verge · 2026-12-29T16:30:00Z
-- [Wooting’s 100HE is its next full-size keyboard, coming in 2027](https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard) — The Verge · 2026-12-29T16:04:50Z
+- [2026: a year in art on The Verge](https://www.theverge.com/tech/1063368/art-2026-best) — The Verge · 2026-12-31T13:00:00Z
+- [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) — The Verge · 2026-12-31T12:00:00Z
+- [Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas](https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas) — The Verge · 2026-12-31T12:00:00Z
+- [量子位编辑作者招聘](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975143&idx=4&sn=d95ef7acf9a75e49d737e407c88ce2d8) — 量子位 · 2026-12-31T07:51:00Z
+- [4B开源模型打赢GPT-5.4？秘诀是给它请了个“反面教师”](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975143&idx=3&sn=91ab83f2d96017c77305d9f12d840bc7) — 量子位 · 2026-12-31T07:51:00Z
+- [不愧是国模生图第一！实测阿里Qwen-Image-3.5](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975143&idx=2&sn=03d1351f0a03712605e76615bec970cf) — 量子位 · 2026-12-31T07:51:00Z
+- [这年头具身大模型的就业面，属实有点广了啊...](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975143&idx=1&sn=898df3a94a4064d1c871911066cd9ff0) — 量子位 · 2026-12-31T07:51:00Z
+- [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay) — The Verge · 2026-12-30T22:59:07Z
+- [Trump signs ban on prediction market gambling involving war and death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law) — The Verge · 2026-12-30T18:25:25Z
+- [Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement) — The Verge · 2026-12-30T15:23:46Z
+- [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) — The Verge · 2026-12-30T14:28:47Z
